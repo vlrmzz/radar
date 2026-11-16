@@ -1,0 +1,124 @@
+{
+  "week": "2026-w47",
+  "summary": "Anthropic and Google each released a new flagship-tier model, and MiniMax published open weights for a high-resolution image model.",
+  "picks": [
+    {
+      "title": "Claude Fable 5.2 and Mythos 5.2 launch",
+      "signal": "923 points on Hacker News",
+      "tags": [
+        "models",
+        "assistants"
+      ],
+      "note": "Anthropic released Claude Fable 5.2 and Mythos 5.2, upgrades that share one underlying model. Anthropic says output is faster than the 5.1 versions and reports gains on agentic coding and computer-use benchmarks, though these are the company's own results. Fable 5.2 is available through the API as claude-fable-5-2 and on the major cloud platforms. Mythos 5.2 is the same model without the cyber and biology safeguards and is limited to vetted organizations.",
+      "sources": [
+        [
+          "Anthropic announcement",
+          "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        ],
+        [
+          "Hacker News thread",
+          "https://news.ycombinator.com/item?id=50429068"
+        ]
+      ],
+      "chart": {
+        "stats": [
+          [
+            "Hacker News points",
+            "hn|Claude Fable 5.2 and Mythos 5.2"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Gemini 4 Hydrogen: Google's fast model for coding and agents",
+      "signal": "571 points on Hacker News",
+      "tags": [
+        "models",
+        "assistants"
+      ],
+      "note": "Google announced Gemini 4 Hydrogen, a fast, efficient model for everyday coding and agent work. Google's frontier models for deep reasoning are Gemini 4 Carbon and Argon, and Hydrogen is meant for quick execution alongside them. It adds an extra 'xhigh' thinking level and has a million-token context window, meaning it can take very long inputs. Google says it is available in the Gemini API, AI Studio and the Gemini app. The benchmark figures in the post are Google's own.",
+      "sources": [
+        [
+          "Google announcement",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        ],
+        [
+          "Hacker News thread",
+          "https://news.ycombinator.com/item?id=50471431"
+        ]
+      ],
+      "chart": {
+        "stats": [
+          [
+            "Hacker News points",
+            "hn|Gemini 4 Hydrogen"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "MiniMax-H3-Image: open-weight image model for 16-megapixel output",
+      "signal": "1207 likes on Hugging Face",
+      "tags": [
+        "image",
+        "open models"
+      ],
+      "note": "MiniMax published MiniMax-H3-Image, an open-weight model that makes and edits images with one checkpoint. The model card says it generates about 16 megapixels directly, uses 6 sampling steps, and accepts up to 16 reference images for editing. The transformer folder is about 66 GB, and the license is a custom community license that may need separate written authorization.",
+      "sources": [
+        [
+          "Model card",
+          "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+        ]
+      ],
+      "chart": {
+        "stats": [
+          [
+            "Hugging Face likes",
+            "hf|MiniMaxAI/MiniMax-H3-Image|likes"
+          ]
+        ]
+      }
+    }
+  ],
+  "also_repos": [],
+  "also_hn_exclude": [
+    "Anthropic IPO",
+    "Nvidia allegedly",
+    "United Airlines",
+    "Google Gemini routes",
+    "Foldable Flight",
+    "Reverse engineering my Coway",
+    "My AI agents found"
+  ],
+  "skipped": [
+    [
+      "ChatGPT Wikipedia views up 109%",
+      "No cause could be confirmed on a primary source."
+    ],
+    [
+      "Qwen Code installs up 70%",
+      "No release notes were checked to explain the rise."
+    ],
+    [
+      "Apple local-AI Mac app",
+      "Only a third-party report, no official page."
+    ],
+    [
+      "Uncensored fine-tunes trending on Hugging Face",
+      "Jailbroken derivatives, left out."
+    ]
+  ],
+  "unreliable": [
+    "Claude Code"
+  ],
+  "watchlist_changes": [],
+  "review": {
+    "mode": "agent",
+    "checked": 3,
+    "fixed": [
+      "Claude Fable 5.2 and Mythos 5.2 launch",
+      "Gemini 4 Hydrogen: Google's fast model for coding and agents"
+    ],
+    "dropped": []
+  }
+}
