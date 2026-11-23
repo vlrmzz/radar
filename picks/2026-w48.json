@@ -1,0 +1,142 @@
+{
+  "week": "2026-w48",
+  "summary": "OpenAI and Google each released new models, an open-weight multimodal model led Hugging Face, and vLLM installs rose after a major release.",
+  "picks": [
+    {
+      "title": "GPT-6.2 Astra and Sol: OpenAI's new frontier and everyday models",
+      "signal": "1347 points on Hacker News",
+      "tags": [
+        "models",
+        "assistants"
+      ],
+      "note": "OpenAI released GPT-6.2 Astra, a model for demanding projects, and GPT-6.2 Sol, a cheaper one for everyday work. OpenAI says both give better results with fewer output tokens, and that Sol comes close to Astra on a coding benchmark at a fraction of the cost. They are in ChatGPT and Codex for paid plans and in the API as gpt-6.2-astra and gpt-6.2-sol. The benchmark figures are OpenAI's own.",
+      "sources": [
+        [
+          "OpenAI announcement",
+          "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        ],
+        [
+          "Hacker News thread",
+          "https://news.ycombinator.com/item?id=50535230"
+        ]
+      ],
+      "chart": {
+        "stats": [
+          [
+            "Hacker News points",
+            "hn|GPT‑6.2 Astra"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Gemini 4 Neon: Google's balanced model for coding and agents",
+      "signal": "1066 points on Hacker News",
+      "tags": [
+        "models",
+        "assistants"
+      ],
+      "note": "Google announced Gemini 4 Neon, aimed at software engineering, knowledge work and science. It sits between Gemini 4 Carbon, for the hardest long projects, and Gemini 4 Hydrogen, for fast everyday tasks. It has four thinking levels, so teams can trade intelligence against cost, and a 1-million-token context window, meaning it can take very long inputs. It is in the Gemini API, AI Studio and the Gemini app. Rankings in the post are Google's own report.",
+      "sources": [
+        [
+          "Google announcement",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        ],
+        [
+          "Hacker News thread",
+          "https://news.ycombinator.com/item?id=50552424"
+        ]
+      ],
+      "chart": {
+        "stats": [
+          [
+            "Hacker News points",
+            "hn|Gemini 4 Neon"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Inkling-2-Mini: an open-weight multimodal model from Thinking Machines",
+      "signal": "#1 trending on Hugging Face",
+      "tags": [
+        "models",
+        "open weights"
+      ],
+      "note": "Thinking Machines Lab released Inkling-2-Mini under the Apache 2.0 license, so anyone can use and modify it. It has about 26.4B parameters in total but uses only 3.4B per token, because it is a mixture-of-experts model (each token goes to a few specialist sub-networks). It takes text and images and writes text, with a context window of up to a million tokens. A community GGUF version for running it locally appeared within days.",
+      "sources": [
+        [
+          "Model card",
+          "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+        ]
+      ],
+      "chart": {
+        "stats": [
+          [
+            "Hugging Face trending",
+            "hfrank|thinkingmachines/Inkling-2-Mini"
+          ],
+          [
+            "Hugging Face likes",
+            "hf|thinkingmachines/Inkling-2-Mini|likes"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "vLLM installs grow as v0.34.0 lands",
+      "signal": "vLLM +40%, SGLang -61%",
+      "tags": [
+        "developer tools",
+        "inference"
+      ],
+      "note": "vLLM, a popular engine for serving language models, grew 40% in installs over the recent weeks, against 13% for Transformers. Its v0.34.0 release added 10 new models, made the larger KV cache (the memory that holds a conversation's state) the default, and removed the old GPU runner. SGLang, a similar engine, fell 61%, though from a much smaller base.",
+      "sources": [
+        [
+          "vLLM releases",
+          "https://github.com/vllm-project/vllm/releases"
+        ]
+      ],
+      "chart": {
+        "highlight": [
+          "vLLM",
+          "SGLang"
+        ],
+        "context": [
+          "Transformers",
+          "@median"
+        ]
+      }
+    }
+  ],
+  "also_repos": [],
+  "also_hn_exclude": [],
+  "skipped": [
+    [
+      "Claude Wikipedia views +42%, ChatGPT +33%",
+      "No cause checkable on a primary source."
+    ],
+    [
+      "OpenAI Agents SDK installs +45%",
+      "Its Codex provider is only in an alpha release, so the cause is unclear."
+    ],
+    [
+      "Anthropic Nasdaq debut and market stories",
+      "Company and finance news."
+    ],
+    [
+      "Qwen Code installs +66%",
+      "Small base, no checkable cause."
+    ]
+  ],
+  "unreliable": [
+    "Claude Code"
+  ],
+  "watchlist_changes": [],
+  "review": {
+    "mode": "agent",
+    "checked": 4,
+    "fixed": [],
+    "dropped": []
+  }
+}
