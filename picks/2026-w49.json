@@ -1,0 +1,125 @@
+{
+  "week": "2026-w49",
+  "summary": "A new model built on looping layers drew heavy attention, and installs of MCP tools and a browser tool for AI agents kept growing.",
+  "picks": [
+    {
+      "title": "GLM-5.4: Z.ai's first loop transformer",
+      "signal": "1188 points on Hacker News",
+      "tags": [
+        "models"
+      ],
+      "note": "Z.ai (the maker of the GLM models) published GLM-5.4 and calls it its first loop transformer, a design that reuses some of the model's layers more than once. The post is titled \"Toward generalized coding\", so coding is its stated focus. It drew 1188 points on Hacker News, one of the most-discussed model posts of the week. Any quality claims are Z.ai's own.",
+      "sources": [
+        [
+          "Z.ai announcement",
+          "https://z.ai/blog/glm-5.4"
+        ],
+        [
+          "Hacker News thread",
+          "https://news.ycombinator.com/item?id=50609685"
+        ]
+      ],
+      "chart": {
+        "stats": [
+          [
+            "Hacker News points",
+            "hn|GLM-5.4"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "FastMCP installs jump as version 4.2 ships fast",
+      "signal": "FastMCP +30%, MCP Python SDK +19%",
+      "tags": [
+        "developer tools",
+        "MCP"
+      ],
+      "note": "MCP (Model Context Protocol) is a standard way for AI assistants to connect to tools and data. FastMCP, a Python framework for building MCP servers, grew 30% in trend, ahead of the official MCP Python SDK at 19% and the MCP TypeScript SDK at 10%. FastMCP shipped seven releases, from 4.2.0 on 13 November to 4.2.6 on 25 November, adding server-side agent skills, OAuth fixes and more. The release notes do not say what drove the install jump.",
+      "sources": [
+        [
+          "FastMCP releases",
+          "https://github.com/jlowin/fastmcp/releases"
+        ]
+      ],
+      "chart": {
+        "highlight": [
+          "FastMCP",
+          "MCP Python SDK"
+        ],
+        "context": [
+          "MCP TypeScript SDK",
+          "@median"
+        ]
+      }
+    },
+    {
+      "title": "Playwright MCP installs grow after v0.0.86",
+      "signal": "Playwright MCP +35%",
+      "tags": [
+        "developer tools",
+        "agents"
+      ],
+      "note": "Playwright MCP lets an AI assistant control a web browser through the MCP standard. Its installs grew 35%, against 16% for Browser Use and 19% for Crawl4AI, two other tools that let software drive or read web pages. The latest release, v0.0.86 on 18 November, added resumable tab groups for the browser extension and a page to manage connected clients.",
+      "sources": [
+        [
+          "Playwright MCP releases",
+          "https://github.com/microsoft/playwright-mcp/releases"
+        ]
+      ],
+      "chart": {
+        "highlight": [
+          "Playwright MCP"
+        ],
+        "context": [
+          "Browser Use",
+          "Crawl4AI",
+          "@median"
+        ]
+      }
+    }
+  ],
+  "also_repos": [],
+  "also_hn_exclude": [
+    "\"Dario is hyping",
+    "Google account banned",
+    "The New York Times warns",
+    "OpenAI cuts GPT-6.2 usage"
+  ],
+  "skipped": [
+    [
+      "Inkling-2-Mini still #1 on Hugging Face",
+      "Already a pick last week; nothing new."
+    ],
+    [
+      "vLLM installs +35%",
+      "Already a pick last week; no new release."
+    ],
+    [
+      "faster-whisper installs +38%",
+      "No recent release, so no cause to check."
+    ],
+    [
+      "Qwen Code installs +79%",
+      "Small base, no checkable cause."
+    ],
+    [
+      "Google's DeepCrossAttention",
+      "A 2025 research result, not new this week."
+    ],
+    [
+      "Wikipedia views fell for every assistant tracked",
+      "A broad drop with no single cause to check."
+    ]
+  ],
+  "unreliable": [
+    "Claude Code"
+  ],
+  "watchlist_changes": [],
+  "review": {
+    "mode": "agent",
+    "checked": 3,
+    "fixed": [],
+    "dropped": []
+  }
+}
