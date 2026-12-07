@@ -1,0 +1,121 @@
+{
+  "week": "2026-w50",
+  "summary": "Two open-weights models led the week: Alibaba's Qwen4-35B-A3B and Amazon's Ergo.",
+  "picks": [
+    {
+      "title": "Qwen4-35B-A3B tops Hugging Face trending",
+      "signal": "#1 trending on Hugging Face",
+      "tags": [
+        "models"
+      ],
+      "note": "Alibaba's Qwen team released Qwen4-35B-A3B under the Apache-2.0 license, which allows commercial use. It is a mixture-of-experts model: about 35B parameters in total, with 3B active for each token, which keeps it fast to run. It accepts images and video as well as text and supports a context of about one million tokens. The speed and agent claims come from the Qwen team's own model card.",
+      "sources": [
+        [
+          "Model card",
+          "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        ],
+        [
+          "Hacker News thread",
+          "https://news.ycombinator.com/item?id=50755448"
+        ]
+      ],
+      "chart": {
+        "stats": [
+          [
+            "Hugging Face trending",
+            "hfrank|Qwen/Qwen4-35B-A3B"
+          ],
+          [
+            "Hugging Face likes",
+            "hf|Qwen/Qwen4-35B-A3B|likes"
+          ],
+          [
+            "Hacker News points",
+            "hn|Qwen4-35B-A3B"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Amazon releases Ergo, an open-weights coding model",
+      "signal": "1830 points on Hacker News",
+      "tags": [
+        "models"
+      ],
+      "note": "Amazon published Ergo as an open-weights model, meaning the trained model files can be downloaded and run by others. Amazon says it ranks first among U.S. open-weights models on the seven coding benchmarks it reports. Those results are Amazon's own and were not independently checked. It was the top AI story on Hacker News by points this week.",
+      "sources": [
+        [
+          "Amazon announcement",
+          "https://www.aboutamazon.com/amazon-ergo"
+        ],
+        [
+          "Hacker News thread",
+          "https://news.ycombinator.com/item?id=50718402"
+        ]
+      ],
+      "chart": {
+        "stats": [
+          [
+            "Hacker News points",
+            "hn|Amazon Ergo"
+          ],
+          [
+            "Hugging Face likes",
+            "hf|Amazon-FMR/Ergo|likes"
+          ]
+        ]
+      }
+    }
+  ],
+  "also_repos": [],
+  "also_hn_exclude": [
+    "People report Claude sabotages",
+    "Post Quantum WireGuard",
+    "I quit big tech",
+    "My OpenAI Dot",
+    "Google sent me to collections",
+    "CrowdGPT"
+  ],
+  "skipped": [
+    [
+      "Qwen Code installs +76%",
+      "No checkable cause for the install growth; skipped in earlier weeks for the same reason."
+    ],
+    [
+      "FastMCP +74% installs",
+      "Already a pick last week; release notes for 4.2.7 do not explain the jump."
+    ],
+    [
+      "Claude Code installs +16%",
+      "Main install route is a native installer, so the npm count is unreliable."
+    ],
+    [
+      "verl +143% installs",
+      "Small base (10653 installs) and no checkable cause."
+    ],
+    [
+      "Prelude 9B open European model",
+      "Announcement page was not checked against a model card."
+    ],
+    [
+      "Wikipedia views fell for ChatGPT, Gemini and DeepSeek",
+      "Reflects a spike the weeks before, not a new event."
+    ]
+  ],
+  "unreliable": [
+    "Claude Code",
+    "SGLang"
+  ],
+  "watchlist_changes": [],
+  "review": {
+    "mode": "agent",
+    "checked": 3,
+    "fixed": [],
+    "dropped": [
+      {
+        "title": "Qwen Code installs grow as releases ship almost daily",
+        "why": "no checkable cause for the install growth"
+      }
+    ]
+  }
+}
